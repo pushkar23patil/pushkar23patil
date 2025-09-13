@@ -13,7 +13,7 @@
 ---
 
 ## 📫 Connect with Me  
-- 💼 [LinkedIn](#) *(https://www.linkedin.com/in/pushkar-patil-404093271/)*  
-- 🐙 [GitHub](#) *(https://github.com/pushkar23patil)*  
+- 💼 LinkedIn: *(https://www.linkedin.com/in/pushkar-patil-404093271/)*  
+- 🐙 GitHub: *(https://github.com/pushkar23patil)*  
 - ✉️ Email: *(pushkarpatil2303@gmail.com)*  
 
